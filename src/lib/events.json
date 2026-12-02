@@ -823,5 +823,27 @@
         "link": "https://pistolwhip.bigcartel.com/product/realm-of-torment-130227",
         "image_url": "/src/assets/2027-02-13-realm-of-torment.webp",
         "pub_date": "Sat, 21 Nov 2026 21:21:46 +0000"
+    },
+    {
+        "id": 62,
+        "city": "London",
+        "title": "One Step Closer",
+        "date": "2027-02-13",
+        "venue": "The Underworld",
+        "description": "Support from Turn Of Phrase plus more TBA.",
+        "link": "https://pit.live/events/one-step-closer-1",
+        "image_url": "/src/assets/2027-02-13-one-step-closer.webp",
+        "pub_date": "Wed, 02 Dec 2026 18:36:38 +0000"
+    },
+    {
+        "id": 63,
+        "city": "London",
+        "title": "Splitknuckle",
+        "date": "2026-12-19",
+        "venue": "New River Studios",
+        "description": "Support from Ironed Out, Bun Dem Out, My Cross To Bare, Toil, Beer Money and Paresthesia.",
+        "link": "https://pit.live/events/splitknuckle",
+        "image_url": "/src/assets/2026-12-19-splitknuckle.webp",
+        "pub_date": "Wed, 02 Dec 2026 18:38:23 +0000"
     }
 ]
