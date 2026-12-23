@@ -849,12 +849,23 @@
     {
         "id": 64,
         "city": "London",
-        "title": "Incaseyououteave — Final Show",
+        "title": "Incaseyouleave",
         "date": "2026-12-06",
         "venue": "New Cross Inn",
         "description": "Support from Indifferent Engine, Form Affinity, Bearhug, Sweet Fish and Doll Face.",
         "link": "n/a",
         "image_url": "/src/assets/2026-12-06-incaseyououteave-final-show.webp",
         "pub_date": "Sat, 05 Dec 2026 14:28:34 +0000"
+    },
+    {
+        "id": 65,
+        "city": "London",
+        "title": "Demonstration of Power",
+        "date": "2027-02-12",
+        "venue": "Chat's Palace",
+        "description": "Support from Sand, Bun Dem Out, Prowler and Elicit.",
+        "link": "https://brokenremains.bigcartel.com/product/demonstration-of-power-sand",
+        "image_url": "/src/assets/2027-02-12-demonstration-of-power.webp",
+        "pub_date": "Sat, 23rd Dec 2026 15:12:00 +0000"
     }
 ]
